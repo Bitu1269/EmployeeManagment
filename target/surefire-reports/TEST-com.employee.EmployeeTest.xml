@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.employee.EmployeeTest" time="0.035" tests="2" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.employee.EmployeeTest" time="0.036" tests="2" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="25"/>
     <property name="sun.jnu.encoding" value="UTF-8"/>
@@ -12,8 +12,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="IN"/>
     <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk/25.0.1/libexec/openjdk.jdk/Contents/Home/lib"/>
-    <property name="sun.java.command" value="/Users/bitukumar/Semester5Doc/EmployeeManagement/target/surefire/surefirebooter-20251204173624524_3.jar /Users/bitukumar/Semester5Doc/EmployeeManagement/target/surefire 2025-12-04T17-36-24_440-jvmRun1 surefire-20251204173624524_1tmp surefire_0-20251204173624524_2tmp"/>
-    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="sun.java.command" value="/Users/bitukumar/Semester5Doc/EmployeeManagement/target/surefire/surefirebooter-20251219131547742_3.jar /Users/bitukumar/Semester5Doc/EmployeeManagement/target/surefire 2025-12-19T13-15-47_675-jvmRun1 surefire-20251219131547742_1tmp surefire_0-20251219131547742_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="/Users/bitukumar/Semester5Doc/EmployeeManagement/target/test-classes:/Users/bitukumar/Semester5Doc/EmployeeManagement/target/classes:/Users/bitukumar/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/Users/bitukumar/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -26,12 +25,11 @@
     <property name="basedir" value="/Users/bitukumar/Semester5Doc/EmployeeManagement"/>
     <property name="java.vm.compressedOopsMode" value="Zero based"/>
     <property name="line.separator" value="&#10;"/>
-    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="apple.awt.application.name" value="ForkedBooter"/>
-    <property name="surefire.real.class.path" value="/Users/bitukumar/Semester5Doc/EmployeeManagement/target/surefire/surefirebooter-20251204173624524_3.jar"/>
+    <property name="surefire.real.class.path" value="/Users/bitukumar/Semester5Doc/EmployeeManagement/target/surefire/surefirebooter-20251219131547742_3.jar"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
-    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
     <property name="java.runtime.version" value="25.0.1"/>
     <property name="user.name" value="bitukumar"/>
     <property name="stdout.encoding" value="UTF-8"/>
@@ -56,7 +54,6 @@
     <property name="java.vm.version" value="25.0.1"/>
     <property name="stdin.encoding" value="UTF-8"/>
     <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
-    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
     <property name="java.class.version" value="69.0"/>
   </properties>
   <testcase name="testUpdateEmployee" classname="com.employee.EmployeeTest" time="0.003"/>
